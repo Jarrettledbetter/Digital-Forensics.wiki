@@ -15,6 +15,8 @@ Each group will choose 2-3 chapters from the following:
 - **Chapter 10**: Virtual Machine Forensics, Live Acquisitions, and Network Forensics
 
 ---
+![Group Project Instructions](https://github.com/user-attachments/assets/81ea4f6e-8170-4ce0-9170-f954e89f2a06)
+
 
 ### 2. Project Implementation
 - Develop a group project demonstrating the practical application of the concepts from the selected chapters.
