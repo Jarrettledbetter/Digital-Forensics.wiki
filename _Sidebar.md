@@ -6,7 +6,7 @@
 - [Anticipated Results](./Anticipated-Results)
 - [Recommendations](./Recommendations)
 - [Timeline of Activities](./Timeline-of-Activities)
-![sidebar](https://github.com/user-attachments/assets/352571c0-8362-4574-a61d-ef6dfd16c67b)
+
 
 
 - [Tool Performance Benchmarks](./Tool-Performance-Benchmarks)
