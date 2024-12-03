@@ -2,15 +2,19 @@
 This wiki is the central hub for documenting the Digital Forensics Tools Evaluation Project. It includes an overview of the project, methodologies, results, and recommendations.
 
 ## Table of Contents
-- [Executive Summary](./Executive-Summary)
-- [Tools Utilized](./Tools-Utilized)
-- [Timeline of Activities](./Timeline-of-Activities)
-- [Analysis Methodology](./Analysis-Methodology)
-- [Checklists for Analysts](./Checklists-for-Analysts)
-- [Anticipated Results](./Anticipated-Results)
-- [Recommendations](./Recommendations)
-- [Tool Performance Benchmarks](./Tool-Performance-Benchmarks)
-- [References](./References)
+
+1. [Home](./Home)
+2. [Executive Summary](./Executive-Summary)
+3. [Group Project Instructions](./Group-Project-Instructions)
+4. [Analysis Methodology](./Analysis-Methodology)
+5. [Checklists for Analysts](./Checklists-for-Analysts)
+6. [Anticipated Results](./Anticipated-Results)
+7. [Recommendations](./Recommendations)
+8. [Timeline of Activities](./Timeline-of-Activities)
+9. [Tool Performance Benchmarks](./Tool-Performance-Benchmarks)
+10. [Tools Utilized](./Tools-Utilized)
+11. [References](./References)
+
 
 ---
 
